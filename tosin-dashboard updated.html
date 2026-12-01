@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tosin | Ikeja Branch Sales Dashboard</title>
+<style>
+:root{--navy:#102a43;--blue:#1769aa;--orange:#f26a3d;--ink:#243b53;--muted:#627d98;--line:#d9e2ec;--bg:#f4f7fb;--white:#fff;--green:#16845b}
+*{box-sizing:border-box} body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:var(--ink)}
+header{background:var(--navy);color:white;padding:28px max(22px,calc((100% - 1120px)/2))}
+header .eyebrow{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:#bcccdc}
+header h1{font-size:28px;margin:9px 0 7px}
+header p{margin:0;color:#d9e2ec;font-size:14px}
+main{max-width:1120px;margin:26px auto;padding:0 20px 40px}
+.meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px;color:var(--muted);font-size:13px}
+.section-title{font-size:17px;margin:24px 0 13px;color:var(--navy)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:19px;box-shadow:0 3px 12px rgba(16,42,67,.04)}
+.card .label{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.55px;line-height:1.4}
+.card .value{font-size:27px;font-weight:700;color:var(--navy);margin:11px 0 6px;letter-spacing:-.5px}
+.card .note{font-size:12px;color:var(--muted)}
+.card.highlight{border-top:4px solid var(--orange)}
+.card.branch{border-top:4px solid var(--blue)}
+.card.share{border-top:4px solid var(--green)}
+.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:20px;margin-top:15px}
+.panel h2{font-size:16px;color:var(--navy);margin:0 0 6px}
+.panel p.sub{font-size:12px;color:var(--muted);margin:0 0 18px}
+.metric-row{display:grid;grid-template-columns:190px 1fr 110px;align-items:center;gap:14px;margin:17px 0;font-size:13px}
+.track{height:12px;background:#edf2f7;border-radius:20px;overflow:hidden}
+.fill{height:100%;border-radius:20px;background:var(--blue)}
+.fill.orange{background:var(--orange)}
+.metric-row strong{text-align:right;color:var(--navy)}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:12px 10px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;background:#f8fafc}
+td:last-child,th:last-child{text-align:right}
+.callout{margin-top:16px;background:#fff8f3;border:1px solid #f8d5c5;border-radius:10px;padding:14px 16px;font-size:13px;line-height:1.55;color:#69412f}
+footer{text-align:center;color:var(--muted);font-size:11px;margin:24px 0 0}
+@media(max-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card .value{font-size:22px}.metric-row{grid-template-columns:1fr 85px;gap:8px}.metric-row .track{grid-column:1/-1;grid-row:2}.metric-row strong{grid-column:2;grid-row:1}}
+@media(max-width:480px){.cards{grid-template-columns:1fr}header h1{font-size:23px}main{padding:0 14px 30px}.card .value{font-size:25px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">TravelTank · Branch Performance</div>
+  <h1>Tosin's Sales Contribution to Ikeja Branch</h1>
+  <p>Performance snapshot from July to October 2026</p>
+</header>
+<main>
+  <div class="meta">
+    <span><strong>Reporting period:</strong> July 2026 – October 2026</span>
+    <span><strong>Currency:</strong> Nigerian Naira (₦)</span>
+  </div>
+
+  <h2 class="section-title">Tosin's personal performance</h2>
+  <section class="cards">
+    <article class="card highlight">
+      <div class="label">Tosin's personal sales</div>
+      <div class="value">₦40,629,470</div>
+      <div class="note">Personal sales recorded in the supplied figures</div>
+    </article>
+    <article class="card highlight">
+      <div class="label">Tosin's personal income</div>
+      <div class="value">₦3,347,753.47</div>
+      <div class="note">Personal income recorded in the supplied figures</div>
+    </article>
+    <article class="card branch">
+      <div class="label">Ikeja B2B sales</div>
+      <div class="value">₦52,506,989</div>
+      <div class="note">Branch B2B sales in the supplied figures</div>
+    </article>
+  </section>
+
+  <h2 class="section-title">Ikeja branch contribution</h2>
+  <section class="cards">
+    <article class="card branch">
+      <div class="label">Ikeja B2B income</div>
+      <div class="value">₦1,187,394</div>
+      <div class="note">Total B2B profit attributed to Ikeja branch</div>
+    </article>
+    <article class="card share">
+      <div class="label">Ikeja share of total B2B sales</div>
+      <div class="value">3.27%</div>
+      <div class="note">₦52.51m of ₦1.604bn total B2B sales</div>
+    </article>
+    <article class="card share">
+      <div class="label">Ikeja share of total B2B income</div>
+      <div class="value">2.38%</div>
+      <div class="note">₦1.19m of ₦49.89m total B2B income</div>
+    </article>
+  </section>
+
+  <section class="panel">
+    <h2>Ikeja's contribution to overall B2B performance</h2>
+    <p class="sub">Branch totals compared with TravelTank's overall B2B totals</p>
+    <div class="metric-row">
+      <span>B2B sales contribution</span>
+      <div class="track"><div class="fill" style="width:3.27%"></div></div>
+      <strong>3.27%</strong>
+    </div>
+    <div class="metric-row">
+      <span>B2B income contribution</span>
+      <div class="track"><div class="fill orange" style="width:2.38%"></div></div>
+      <strong>2.38%</strong>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Supporting figures</h2>
+    <p class="sub">Values supplied for the July–October 2026 performance snapshot</p>
+    <table>
+      <thead><tr><th>Metric</th><th>Amount</th></tr></thead>
+      <tbody>
+        <tr><td>Tosin's personal sales</td><td>₦40,629,470</td></tr>
+        <tr><td>Tosin's personal income</td><td>₦3,347,753.47</td></tr>
+        <tr><td>Ikeja B2B sales</td><td>₦52,506,989</td></tr>
+        <tr><td>Ikeja B2B income</td><td>₦1,187,394</td></tr>
+        <tr><td>Total TravelTank B2B sales</td><td>₦1,604,375,623</td></tr>
+        <tr><td>Total TravelTank B2B income</td><td>₦49,893,087</td></tr>
+      </tbody>
+    </table>
+    <div class="callout"><strong>Reading this dashboard:</strong> The 3.27% sales contribution and 2.38% income contribution represent Ikeja branch's share of TravelTank's overall B2B results. Tosin's personal sales and income are shown separately above; the supplied figures do not include a monthly breakdown.</div>
+  </section>
+  <footer>TravelTank · Internal performance dashboard · Figures based on the data supplied</footer>
+</main>
+</body>
+</html>
